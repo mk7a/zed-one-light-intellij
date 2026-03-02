@@ -1,0 +1,16 @@
+<idea-plugin>
+  <id>com.mk7a.zed.onelight</id>
+  <name>Zed One Light Theme</name>
+  <vendor>mk7a</vendor>
+  <description><![CDATA[
+    A light IntelliJ UI theme and editor color scheme based on Zed's One Light theme.
+    Original theme by Zed Industries; this is a community port.
+  ]]></description>
+  <depends>com.intellij.modules.platform</depends>
+  <depends>com.intellij.modules.lang</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="zed-one-light" path="/themes/zed-one-light.theme.json"/>
+    <bundledColorScheme id="Zed One Light" path="colorSchemes/Zed One Light"/>
+  </extensions>
+</idea-plugin>
